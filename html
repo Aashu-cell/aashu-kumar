@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Creative Space</title>
+
+    <!-- CSS START -->
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            color: #172033;
+            background: linear-gradient(135deg, #e8f0ff, #f8eaff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .card {
+            width: min(100%, 620px);
+            text-align: center;
+            background: white;
+            padding: 48px 32px;
+            border-radius: 22px;
+            box-shadow: 0 18px 55px rgba(44, 54, 100, 0.12);
+        }
+
+        .tag {
+            color: #6754d9;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: clamp(30px, 6vw, 46px);
+            margin: 16px 0;
+        }
+
+        p {
+            color: #657087;
+            line-height: 1.7;
+            margin: 0 auto 25px;
+            max-width: 440px;
+        }
+
+        button {
+            border: none;
+            border-radius: 999px;
+            padding: 13px 23px;
+            cursor: pointer;
+            background: #6754d9;
+            color: white;
+            font-size: 15px;
+            transition: 0.2s;
+        }
+
+        button:hover {
+            background: #5140bd;
+            transform: translateY(-2px);
+        }
+
+        #message {
+            min-height: 26px;
+            margin-top: 18px;
+            color: #5140bd;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 34px;
+            color: #9aa2b2;
+            font-size: 12px;
+        }
+    </style>
+    <!-- CSS END -->
+
+</head>
+
+<body>
+
+    <main class="card">
+
+        <div class="tag">WELCOME TO MY WEBSITE</div>
+
+        <h1>Make Something Amazing.</h1>
+
+        <p>
+            A small corner of the internet for ideas,
+            creativity, and new beginnings.
+            Thanks for stopping by!
+        </p>
+
+        <button id="helloButton">Say hello</button>
+
+        <div id="message" aria-live="polite"></div>
+
+        <footer>
+            Made with HTML, CSS & JavaScript
+        </footer>
+
+    </main>
+
+    <!-- JAVASCRIPT START -->
+    <script>
+
+        const button = document.getElementById("helloButton");
+
+        const message = document.getElementById("message");
+
+        button.addEventListener("click", function() {
+
+            message.textContent =
+                "Hello! Thanks for visiting 😊";
+
+        });
+
+    </script>
+    <!-- JAVASCRIPT END -->
+
+</body>
+</html>
